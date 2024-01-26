@@ -1,6 +1,3 @@
-
-## Plugins
-
 The following table shows all plugins available for Brandeur. It supports quite a bunch of Fela plugins, but might not always be fully compatible. Therefore we're highlighting the differences as well.
 
 | Name                                                                                                                             | Description                                                                                                             | Compatibility                                                                               |
@@ -21,7 +18,7 @@ The following table shows all plugins available for Brandeur. It supports quite 
 | [fela-plugin-unit](https://github.com/robinweser/fela/tree/master/packages/fela-plugin-unit)                                     | Automatically adds units to values if needed.                                                                           | Full                                                                                        |
 | [fela-plugin-validator](https://github.com/robinweser/fela/tree/master/packages/fela-plugin-validator)                           | Validates, logs & optionally deletes invalid properties for keyframes and rules.                                        | Full                                                                                        |
 
-### Incompatible Fela Plugins
+# Incompatible Fela Plugins
 
 | Plugin                                                                                                                                                                     | Alternative                                                                                                                 |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
